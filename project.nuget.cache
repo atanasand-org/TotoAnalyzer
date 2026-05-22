@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "dgSpecHash": "z+H5pExffP0=",
+  "success": true,
+  "projectFilePath": "/Users/atanasandreev/RiderProjects/TotoAnalyzer/TotoAnalyzer/TotoAnalyzer.csproj",
+  "expectedPackageFiles": [
+    "/Users/atanasandreev/.nuget/packages/anglesharp/1.4.1-beta.523/anglesharp.1.4.1-beta.523.nupkg.sha512",
+    "/Users/atanasandreev/.nuget/packages/microsoft.netcore.platforms/2.0.0/microsoft.netcore.platforms.2.0.0.nupkg.sha512",
+    "/Users/atanasandreev/.nuget/packages/microsoft.win32.systemevents/4.5.0/microsoft.win32.systemevents.4.5.0.nupkg.sha512",
+    "/Users/atanasandreev/.nuget/packages/npoi/2.5.6/npoi.2.5.6.nupkg.sha512",
+    "/Users/atanasandreev/.nuget/packages/portable.bouncycastle/1.8.9/portable.bouncycastle.1.8.9.nupkg.sha512",
+    "/Users/atanasandreev/.nuget/packages/scratchpad.npoi.hwpf/2.5.7/scratchpad.npoi.hwpf.2.5.7.nupkg.sha512",
+    "/Users/atanasandreev/.nuget/packages/sharpziplib/1.4.0/sharpziplib.1.4.0.nupkg.sha512",
+    "/Users/atanasandreev/.nuget/packages/system.configuration.configurationmanager/4.5.0/system.configuration.configurationmanager.4.5.0.nupkg.sha512",
+    "/Users/atanasandreev/.nuget/packages/system.drawing.common/4.5.0/system.drawing.common.4.5.0.nupkg.sha512",
+    "/Users/atanasandreev/.nuget/packages/system.security.cryptography.protecteddata/4.5.0/system.security.cryptography.protecteddata.4.5.0.nupkg.sha512",
+    "/Users/atanasandreev/.nuget/packages/system.security.permissions/4.5.0/system.security.permissions.4.5.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1904",
+      "level": "Warning",
+      "message": "Package 'System.Drawing.Common' 4.5.0 has a known critical severity vulnerability, https://github.com/advisories/GHSA-rxg9-xrhp-64gj",
+      "projectPath": "/Users/atanasandreev/RiderProjects/TotoAnalyzer/TotoAnalyzer/TotoAnalyzer.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/atanasandreev/RiderProjects/TotoAnalyzer/TotoAnalyzer/TotoAnalyzer.csproj",
+      "libraryId": "System.Drawing.Common",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
